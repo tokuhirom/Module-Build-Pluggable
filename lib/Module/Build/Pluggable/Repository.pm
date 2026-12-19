@@ -15,7 +15,7 @@ sub HOOK_configure {
     my $self = shift;
     my $repo = _find_repo(\&_execute);
     if ($repo) {
-        $self->builder->meta_merge('resources', {'repository' => $repo});
+        $self->add_meta_resources(repository => $repo);
     } else {
         $self->log_warn("Cannot determine repository URL\n");
     }
