@@ -8,7 +8,7 @@ requires 'Module::Build', '0.38';
 requires 'Module::Load';
 requires 'Test::SharedFork';
 requires 'parent';
-requires 'perl', '5.008001';
+requires 'perl', '5.024';
 
 on test => sub {
     requires 'Test::More', '0.98';
