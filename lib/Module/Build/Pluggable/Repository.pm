@@ -15,7 +15,7 @@ sub HOOK_configure {
     my $self = shift;
     my $repo = _find_repo(\&_execute);
     if ($repo && _is_valid_url($repo)) {
-        $self->builder->meta_merge('resources', {'repository' => $repo});
+        $self->add_meta_resources(repository => $repo);
     } elsif ($repo) {
         $self->log_warn("Repository URL '$repo' is not a valid URL; not adding it to the metadata\n");
     } else {
