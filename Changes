@@ -2,6 +2,9 @@ Revision history for Perl extension Module::Build::Pluggable
 
 {{$NEXT}}
 
+    - Require Perl 5.24 or later (the Perl toolchain minimum).
+    - CI: test on Perl 5.44, 5.42 and 5.24.
+
 0.11 2026-12-19T06:23:11Z
 
     - Fixed tests on Perl 5.26+: Test::Module::Build::Pluggable now uses
