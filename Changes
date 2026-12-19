@@ -2,6 +2,8 @@ Revision history for Perl extension Module::Build::Pluggable
 
 {{$NEXT}}
 
+0.11 2026-12-19T06:23:11Z
+
     - Fixed tests on Perl 5.26+: Test::Module::Build::Pluggable now uses
       do './Build' and do './Build.PL', since '.' is no longer in @INC. (#8, #9)
     - Repository: Do not put a remote URL that is not a valid URL
